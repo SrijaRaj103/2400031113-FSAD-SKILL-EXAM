@@ -1,0 +1,7 @@
+brooklyn.catalog:
+    version: "0.0.1-SNAPSHOT"
+    itemType: entity
+    items:
+    - id: com.klrf.fsad.exam.MySample
+      item:
+        type: com.klrf.fsad.exam.MySample
